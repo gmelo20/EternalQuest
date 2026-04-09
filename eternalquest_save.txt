@@ -1,0 +1,2 @@
+0
+SimpleGoal|GYM|Ir ao ginasio 3 vezes por semana|3|False

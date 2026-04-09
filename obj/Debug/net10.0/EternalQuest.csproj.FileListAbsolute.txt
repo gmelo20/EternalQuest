@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\byu\EternalQuest\bin\Debug\net10.0\EternalQuest.exe
+C:\Users\Dell\Desktop\byu\EternalQuest\bin\Debug\net10.0\EternalQuest.deps.json
+C:\Users\Dell\Desktop\byu\EternalQuest\bin\Debug\net10.0\EternalQuest.runtimeconfig.json
+C:\Users\Dell\Desktop\byu\EternalQuest\bin\Debug\net10.0\EternalQuest.dll
+C:\Users\Dell\Desktop\byu\EternalQuest\bin\Debug\net10.0\EternalQuest.pdb
+C:\Users\Dell\Desktop\byu\EternalQuest\obj\Debug\net10.0\EternalQuest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\byu\EternalQuest\obj\Debug\net10.0\EternalQuest.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\byu\EternalQuest\obj\Debug\net10.0\EternalQuest.AssemblyInfo.cs
+C:\Users\Dell\Desktop\byu\EternalQuest\obj\Debug\net10.0\EternalQuest.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\byu\EternalQuest\obj\Debug\net10.0\EternalQuest.dll
+C:\Users\Dell\Desktop\byu\EternalQuest\obj\Debug\net10.0\refint\EternalQuest.dll
+C:\Users\Dell\Desktop\byu\EternalQuest\obj\Debug\net10.0\EternalQuest.pdb
+C:\Users\Dell\Desktop\byu\EternalQuest\obj\Debug\net10.0\EternalQuest.genruntimeconfig.cache
+C:\Users\Dell\Desktop\byu\EternalQuest\obj\Debug\net10.0\ref\EternalQuest.dll
